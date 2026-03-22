@@ -1,0 +1,17 @@
+1.Jupyter Notebooks
+
+-Irrigation_Prediction.ipynb → main notebook containing:
+-Data loading and cleaning
+-Encoding and preprocessing
+-Model training (Random Forest, Logistic Regression, Decision Tree)
+-Evaluation (accuracy, confusion matrix, feature importance)
+-Visualizations (8 charts)
+-Sample predictions
+
+2.Dataset
+cleaned_irrigation_data.csv → cleaned dataset used for training
+
+3.Other Supporting Files
+README.md → project description and instructions
+requirements.txt → Python library dependencies
+Screenshoots of graphs

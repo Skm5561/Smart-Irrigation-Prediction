@@ -1,0 +1,72 @@
+1. Software Requirements
+Requirement	Description
+Python	Version 3.8+ (recommended 3.10–3.11)
+Jupyter Notebook	For step-by-step interactive workflow
+Libraries	Required Python libraries:
+- pandas → data manipulation
+- numpy → numerical computations
+- scikit-learn → machine learning (Random Forest, Logistic Regression, Decision Tree)
+- matplotlib → basic visualizations
+- seaborn → advanced plots (heatmaps, barplots)
+
+Installation example:
+
+pip install pandas numpy scikit-learn matplotlib seaborn
+
+
+2. Hardware Requirements
+Requirement	Description
+CPU	Any modern processor (Intel i5/Ryzen 5 or higher recommended)
+RAM	Minimum 4 GB, recommended 8 GB+ for faster training
+Storage	Minimum 100 MB free for dataset, libraries, and notebook files
+
+3. Dataset Requirements
+Dataset file: cleaned_irrigation_data.csv
+Number of records: 3,000
+Columns / Features:
+Soil_Moisture (0–100%)
+Temperature (-10°C to 60°C)
+Humidity (0–100%)
+Rainfall (≥0 mm)
+Soil_Type (categorical: e.g., Sandy, Loamy, Clay)
+Crop_Type (categorical: e.g., Rice, Wheat, Maize)
+Irrigation_Needed (target variable: 0 or 1)
+
+Preprocessing:
+
+No duplicates
+Categorical columns stripped and standardized
+Label encoded for ML models
+Values clipped to realistic ranges
+
+4. Functional Requirements
+Data Preprocessing
+Clean and normalize dataset
+Encode categorical variables
+Handle missing/unrealistic values
+Machine Learning Models
+Primary: Random Forest Classifier
+Comparisons: Logistic Regression, Decision Tree Classifier
+Train-test split (80:20)
+Cross-validation (5-fold)
+Evaluation Metrics
+Accuracy, Precision, Recall, F1-Score
+Confusion matrix (focus on false negatives)
+Feature importance
+Model comparison charts
+Visualization
+Confusion matrix (Random Forest)
+Feature importance
+Model accuracy comparison
+Feature distributions (histograms)
+Correlation heatmap
+Prediction
+Accept new sample input
+Output binary prediction: 0 → No Irrigation, 1 → Irrigation Needed
+Ready for integration into decision support system
+
+5. Non-Functional Requirements
+Robustness: Handle unexpected categorical values safely (e.g., unseen soil or crop types)
+Reproducibility: Fixed random seed for consistent train/test split
+User-friendly: Clear charts and visualizations for reports
+Scalability: Can accommodate additional features or larger datasets in the future
